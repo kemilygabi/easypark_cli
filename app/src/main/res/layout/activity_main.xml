@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F0F14"
+    android:padding="20dp">
+
+
+    <TextView
+        android:id="@+id/btnVoltar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Voltar"
+        android:textColor="#629BEE"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvBoasVindas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Olá, Ana"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BMW (TTT333)"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp">
+        <TextView
+            android:id="@+id/tvVagasDisponiveis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vagas Livres: 49"
+            android:textColor="#629BEE"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tvValorTarifa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="Tarifa: R$ 5,00/h"
+            android:textColor="#9F38A1"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TEMPO DE PERMANÊNCIA"
+            android:textColor="#666666"
+            android:textSize="12sp"
+            android:letterSpacing="0.1" />
+
+
+        <TextView
+            android:id="@+id/tvTempoReal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00:00"
+            android:textSize="80sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="25dp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPagar"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="FINALIZAR E PAGAR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="@drawable/botao_arredondado" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.4" />
+
+</LinearLayout>
